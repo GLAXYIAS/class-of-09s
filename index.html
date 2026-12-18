@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Class of '09 — Web Copies</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; padding: 48px 20px 64px;
+      background: radial-gradient(1100px 520px at 50% -10%, #3a1763 0%, #13091f 55%, #07060c 100%);
+      color: #f7f2ff; font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    main { max-width: 1020px; margin: 0 auto; }
+    h1 { margin: 0 0 10px; font-size: clamp(32px, 6vw, 54px); line-height: 1.05; text-align: center; }
+    .sub { margin: 0 auto 38px; max-width: 620px; text-align: center; color: #cfc4e8; font-size: 17px; line-height: 1.5; }
+    .games { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .card {
+      display: flex; flex-direction: column; gap: 12px; padding: 24px;
+      border: 1px solid rgba(190, 150, 255, .28); border-radius: 18px;
+      background: linear-gradient(160deg, rgba(60, 32, 96, .78), rgba(17, 11, 28, .92));
+      box-shadow: 0 18px 40px rgba(0, 0, 0, .38); text-decoration: none; color: inherit;
+      transition: transform .15s ease, border-color .15s ease;
+    }
+    .card:hover, .card:focus-visible { transform: translateY(-3px); border-color: #d9b8ff; outline: none; }
+    .tag { align-self: flex-start; padding: 4px 10px; border-radius: 999px; background: rgba(255, 196, 86, .14); color: #ffd27a; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    h2 { margin: 0; font-size: 22px; line-height: 1.25; }
+    .card p { margin: 0; color: #cfc4e8; line-height: 1.5; flex: 1; }
+    .play { align-self: stretch; margin-top: 6px; padding: 12px 16px; border-radius: 12px; text-align: center; font-weight: 700; color: #15091f; background: linear-gradient(90deg, #ffd27a, #d9a5ff); }
+    footer { margin-top: 36px; text-align: center; color: #a99bc6; font-size: 13px; line-height: 1.6; }
+    footer a { color: #d9b8ff; }
+    @media (max-width: 820px) { .games { grid-template-columns: 1fr; } body { padding-top: 34px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Class of '09</h1>
+    <p class="sub">Three browser copies. Pick a game and it will open right here. The first load takes a little time while the game files arrive.</p>
+    <div class="games">
+      <a class="card" href="./class-of-09/">
+        <span class="tag">Book one</span>
+        <h2>Class of '09</h2>
+        <p>The first game. Play as Nicole and make choices that change how high school goes for everyone around you.</p>
+        <span class="play">Play Class of '09</span>
+      </a>
+      <a class="card" href="./the-re-up/">
+        <span class="tag">Book two</span>
+        <h2>Class of '09: The Re-Up</h2>
+        <p>The second game. More choices, more endings, and the next school year.</p>
+        <span class="play">Play The Re-Up</span>
+      </a>
+      <a class="card" href="./the-flip-side/">
+        <span class="tag">Book three</span>
+        <h2>Class of '09: The Flip Side</h2>
+        <p>The final game, told from Jecka's side after graduation.</p>
+        <span class="play">Play The Flip Side</span>
+      </a>
+    </div>
+    <footer>
+      Files mirrored from xque.dev's copies. Original games by SBN3.<br>
+      <a href="https://github.com/GLAXYIAS/class-of-09s">Source files and workflow on GitHub</a>
+    </footer>
+  </main>
+</body>
+</html>
